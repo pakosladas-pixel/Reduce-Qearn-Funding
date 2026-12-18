@@ -4,7 +4,7 @@
 ## 1. Metadata
 
 | | |
-|---|---|
+
 | Author | QubicMaxi |
 | Date / Epoch | 244 |
 | Version | v1.3 |
@@ -40,6 +40,7 @@ We ask Computors to cut Qearn's per-epoch funding to about 100k QU from 25,35B Q
 - Staker rewards don't add new utility to the network. CCF proposals do.
 - Qearn burns much less than it receives, and its funding increases circulating supply.
 - Qubic is under price pressure. Funded development builds long-term value and features that will drive the price up.
+- Qearn if getting bigger funding than CCF which is used for development.
 
 ## 5. Proposed changes
 
