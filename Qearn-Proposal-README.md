@@ -30,8 +30,8 @@ We ask Computors to cut Qearn's per-epoch funding to about 100k QU from 25,35B Q
 
 ## 3. Current state
 
-- Emission is 225B QU per epoch after the second halving (epoch 227), with 77.5% of weekly emissions burned. [1]
-- Qearn lets users lock QU for up to 52 weeks. Rewards are paid on unlock, and early unlocking burns part of the reward. [2]
+- Emission is 225B QU per epoch after the second halving (epoch 227), with 77.5% of weekly emissions burned.
+- Qearn lets users lock QU for up to 52 weeks. Rewards are paid on unlock, and early unlocking burns part of the reward.
 - Qearn receives 12.25% of effective emission and the CCF about 8%.
 - Qearn has paid 3.95T in rewards and 600B has been sent to exchanges in total, which shows that mostly its users are people that are willing to hold Qubic even without Qearn.
 
