@@ -4,7 +4,7 @@
 ## 1. Metadata
 
 | | |
-
+|---|---|
 | Author | QubicMaxi |
 | Date / Epoch | 244 |
 | Version | v1.3 |
