@@ -64,6 +64,7 @@ In all options except 0, less QU is paid out as rewards, which reduces new liqui
 
 - Existing locks (up to 52 weeks) remain untouched and keep running.
 - Any change to the SupplyWatcher burn donation stays subject to Computor votes.
+- By reducing funding to 100k QU we ensure that there are no implications with existing contracts.
 
 ## 8. Implementation plan
 
